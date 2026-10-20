@@ -1,21 +1,85 @@
-MIT License
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+专有许可协议 —— 保留所有权利
 
-Copyright (c) 2025 likangbioinfo
+Copyright (c) <2026> <Likang Life Sciences Co., Ltd>. All rights reserved.
+版权所有 (c) <2026> <立康生命科技有限公司>。保留所有权利。
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+ENGLISH VERSION
+===============
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This software and associated documentation files (the "Software") are made
+available solely for viewing on this repository. By accessing, downloading,
+copying, or otherwise using the Software, you agree to the following terms:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. NO LICENSE GRANTED. Except for the limited rights to view and fork this
+   repository as required by the GitHub Terms of Service, no license or other
+   right, express or implied, is granted to you under any copyright, patent,
+   trademark, trade secret, or other intellectual property right of the
+   copyright holder.
+
+2. PROHIBITED ACTIVITIES. Without the prior express written permission of
+   the copyright holder, you may NOT:
+   (a) use, copy, modify, merge, publish, distribute, sublicense, sell, or
+       create derivative works of the Software, in whole or in part;
+   (b) use the Software, in whole or in part, for any ACADEMIC purpose,
+       including but not limited to research, teaching, benchmarking,
+       testing, evaluation, comparison, or publication of any results
+       derived from or relating to the Software (such as papers, theses,
+       reports, presentations, or datasets);
+   (c) use the Software, in whole or in part, for any COMMERCIAL purpose,
+       including but not limited to commercial evaluation, proof of concept,
+       benchmarking against other products, internal business use, or
+       incorporation into any product or service;
+   (d) reverse engineer, decompile, or disassemble any compiled or binary
+       form of the Software, except to the extent such restriction is
+       prohibited by applicable law;
+   (e) publish or disclose any performance data, benchmark results, review,
+       rating, or other evaluation of the Software.
+
+3. PERMISSION REQUESTS. Any use beyond viewing on this repository requires a
+   separate written license agreement. To request permission, contact:
+   <Jiamingming@likanglife.com>.
+
+4. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF,
+   OR IN CONNECTION WITH THE SOFTWARE.
+
+5. GOVERNING LAW. This License shall be governed by the laws of
+   <适用法域，例如：中华人民共和国>, without regard to conflict of law
+   principles.
+
+中文版本（如与英文版本不一致，以英文版本为准）
+==============================================
+
+本软件及其相关文档（以下称"本软件"）仅用于在本仓库中展示。
+访问、下载、复制或以其他方式使用本软件，即表示您同意以下条款：
+
+一、未授予任何许可。除 GitHub 服务条款所要求的查看及 Fork 本仓库的
+有限权利外，版权持有人未以明示或默示方式向您授予任何著作权、专利权、
+商标权、商业秘密或其他知识产权项下的许可或权利。
+
+二、禁止行为。未经版权持有人事先明确书面许可，您不得：
+（一）全部或部分地使用、复制、修改、合并、发布、分发、再许可、销售
+      本软件，或基于本软件创作衍生作品；
+（二）将本软件全部或部分用于任何学术目的，包括但不限于科学研究、
+      教学、基准测试（Benchmark）、测试、评估、对比，或发表任何源自
+      本软件或与之相关的成果（如论文、学位论文、报告、演示文稿或
+      数据集）；
+（三）将本软件全部或部分用于任何商业目的，包括但不限于商业评估、
+      概念验证（POC）、与其他产品的基准对比、内部业务使用，或将其
+      整合进任何产品或服务；
+（四）对本软件的任何编译形式或二进制形式进行反向工程、反编译或
+      反汇编，适用法律禁止该等限制的除外；
+（五）发布或披露本软件的任何性能数据、基准测试结果、评论、评分或
+      其他评价。
+
+三、许可申请。超出本仓库查看范围的任何使用，均需另行签订书面许可
+协议。如需申请许可，请联系：<Jiamingming@likanglife.com>。
+
+四、免责声明。本软件按"现状"提供，不附带任何明示或默示的保证。
+在任何情况下，版权持有人均不对因本软件引起的或与之相关的任何索赔、
+损害或其他责任承担责任。
+
+五、适用法律。本协议适用<适用法域，例如：中华人民共和国>法律，
+不适用冲突法规则。
