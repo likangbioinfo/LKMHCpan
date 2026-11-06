@@ -7,10 +7,6 @@ A pan-specific peptide-MHC class I binding prediction tool
 Antigens/tumor-specific antigens (TAAs/TSAs), which arising from genetic alterations, are crucial in tumor immunotherapy as both key therapeutic targets and vital molecular markers. A critical bottleneck in antigen vaccine development lies in accurately identifying a sufficient number of antigen peptides in each sample while also improving the proportion of peptides that elicit genuine immune responses. To address these limitations, a natural language processing (NLP) based model designed to predict pan-specific peptide-HLA class I binding, named LKMHCpan, has been developed. Through the application of attention mechanisms, we have identified novel sites that greatly facilitate the representation of HLA molecules. Employing this new representation of HLA, LKMHCpan demonstrates significantly improved predictive performance compared to its counterparts, highlighting a substantial advancement in the field.
 
 # Installation
-**We recommend using the zenodo download LKMHCpan singularity**👍:
-
-download LKMHCpan singularity from zenodo：[10.5281/zenodo.18081485](https://doi.org/10.5281/zenodo.18081485),click https://doi.org/10.5281/zenodo.18081485.
-
 ```LKMHCpan：lkmhcpan1.0.3.sif```
 ```Train Data：Table_MHCI_LKMHCpandata_Trim_final.tsv```
 ```Evaluation Data：Evaluation_data_set_from_netMHCpan_trim.csv```
