@@ -36,3 +36,8 @@ The script is invoked from the command line with various parameters that control
 ## Examples
 ### 1）Linux/macOS
 ```singularity exec --nv lkmhcpan1.0.3.sif python /workspace/LKMHCpan/dist/LKMHCpan_predict.py -i peptide_HLA_test.tsv -o peptide_HLA_test_predict.tsv -b 64 -ic 0_1```
+
+## Note
+Any use beyond viewing on this repository requires a
+   separate written license agreement. To request permission, contact:
+   <Jiamingming@likanglife.com>.
